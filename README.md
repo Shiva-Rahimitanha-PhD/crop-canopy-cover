@@ -1,8 +1,11 @@
 # Crop canopy cover from drone images
 
+**Start here:** (canopy_cover.ipynb) walks through the method step by step.
+
+
 Canopy cover, the share of ground covered by green leaves seen from above, is a quick measure of crop establishment and growth. This project measures it in every plot of a field trial from an RGB drone orthomosaic.
 
-![Estimated against true canopy cover for 24 plots](canopy_cover_check.png)
+[Estimated against true canopy cover for 24 plots](canopy_cover_check.png)
 
 **Result:** on a synthetic trial of 24 plots, cover is estimated to within 1.5 percentage points on average (largest error 3.3 points), and moving the threshold by ±0.05 changes the mean error by less than one point.
 
